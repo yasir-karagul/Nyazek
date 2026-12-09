@@ -29,7 +29,7 @@
 | AD-QA-QUEUE | `TPL-QUEUE` | Questions and answers flagged or reported | Publish; remove with a reason | P1 | Q&A rules |
 | AD-SUP-LIST | `TPL-QUEUE` | Tabs: Open · In progress · Waiting for requester · Resolved · Closed. Columns: ticket number, requester type (customer, seller, guest), topic, subject, linked object, assignee, time to first-response and resolution targets | Claim; create a ticket on a caller's behalf (ADM-6) | – | SUP-1 to SUP-11 |
 | AD-SUP-DETAIL | `TPL-DETAIL` | Conversation (public replies and internal notes distinguished); requester summary and recent orders; linked order, return or dispute with shortcuts; canned replies in both languages | Reply; add an internal note; change topic, priority or assignee; link an object; escalate to another role's queue; resolve | Agents see only what their role permits; reveals are logged | SUP-4 to SUP-9 |
-| AD-NOT-LOG | `TPL-LIST` | Messages sent: time, recipient (masked), channel, template, related object, provider status (queued, sent, delivered, failed with reason) | Resend a transactional message; open the related object | Message bodies containing codes or links are never shown | NTF-5, NTF-6 |
+| AD-NOT-LOG | `TPL-LIST` | Messages sent: time, recipient (masked), channel, template, related object, provider status (queued, sent, delivered, failed with reason) | Resend a transactional message (reason required, NTF-8); open the related object | Message bodies containing codes or links are never shown; recipients stay masked | NTF-5, NTF-6, NTF-8 |
 
 ## 3. Content
 

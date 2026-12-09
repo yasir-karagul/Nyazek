@@ -55,6 +55,7 @@ M = manage (create, edit, decide) · R = read · A = approve as second person ·
 | Support tickets | R | – | R | R | M | – | R | R | – | R | – |
 | CMS and templates | R | – | – | – | – | M | – | R | – | – | R |
 | Promotions, loyalty, ads | R | – | – | R | – | – | R | R | – | – | M |
+| Notification delivery log (`AD-NOT-LOG`; recipients masked for every role, no reveal; notification settings are under "Platform settings", promotional campaigns under "Promotions, loyalty, ads") | R, resend | – | – | – | R, resend | – | – | – | – | – | – |
 | 1P offers, cost, stock, margin | R | – | – | R | – | – | – | R | M | – | – |
 | Audit trail | R | – | – | – | – | – | – | R | – | – | – |
 | Analytics | R | R (own domain) | R | R | R | R | R | R | R | R | R |

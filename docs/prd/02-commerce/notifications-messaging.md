@@ -35,6 +35,7 @@ v6 said all events go out by "push, email and Arabic SMS". There is no native ap
 - NTF-5 Each message is recorded with status per channel (`QUEUED`, `SENT`, `DELIVERED`, `FAILED`) and is visible to Support in the delivery log.
 - NTF-6 A notification is requested by publishing `notification.requested` with a template key and data; the Notifications module resolves recipients' contact details itself, so other modules and the event log never carry personal data.
 - NTF-7 Deduplication: the same template for the same reference is not sent twice within its dedupe window.
+- NTF-8 Resend from the delivery log: only Transactional-class messages can be resent; Security-class messages (OTPs, reset and verification links) never are. A resend goes to the account's current verified contact, not to the logged address, needs a reason, is audited, counts against NTF-7, and is limited to `cfg:notifications.resend_max_per_message` (default 2) per original message. Recipients in the log are masked for every role and are not revealable ([ADR-0007](../../adr/0007-decisions-from-the-ia-consistency-pass.md) Addendum).
 
 ## 3. Catalogue
 

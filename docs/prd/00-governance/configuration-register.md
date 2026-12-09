@@ -254,6 +254,7 @@ Owner: Marketing Manager
 | `notifications.quiet_start` | 22:00 | [notifications-messaging](../02-commerce/notifications-messaging.md) |
 | `notifications.quiet_end` | 08:00 | [notifications-messaging](../02-commerce/notifications-messaging.md) |
 | `notifications.promo_max_per_day` | 2 | [notifications-messaging](../02-commerce/notifications-messaging.md) |
+| `notifications.resend_max_per_message` | 2 | [notifications-messaging](../02-commerce/notifications-messaging.md) |
 
 ## `support`
 
@@ -414,4 +415,4 @@ Owner: Finance Manager with the accountant
 |---|---|---|
 | `firstparty.costing_method` | WEIGHTED_AVERAGE | [first-party-operations](../03-sellers/first-party-operations.md) |
 
-Total keys: 141.
+Total keys: 142.
